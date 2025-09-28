@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 13146028ec11e90489389f161672a1a4
+  - enabled: 1
+    path: Assets/Scenes/lvl1.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/inter1.unity
+    guid: ffc10289bb3d1cd4ebe1c1ad58357256
+  - enabled: 1
+    path: Assets/Scenes/lvl2.unity
+    guid: 47806ae2ebf96e543b1d24a86d86e798
+  - enabled: 1
+    path: Assets/Scenes/inter2.unity
+    guid: 7ff52bbcab3b7644aa80f7cb1cfa5788
+  - enabled: 1
+    path: Assets/Scenes/lvl3.unity
+    guid: 2ab245681a0eb2c4ebf61efcabd97baf
+  - enabled: 1
+    path: Assets/Scenes/inter3.unity
+    guid: 766d5e11595b3394ebfd41b3dfeab613
+  - enabled: 1
+    path: Assets/Scenes/lvl4.unity
+    guid: ecf41d97e89b33647a6821331c041978
+  - enabled: 1
+    path: Assets/Scenes/inter4.unity
+    guid: 9a1f7480e0371a3458505cbc1e617eac
+  - enabled: 1
+    path: Assets/Scenes/lvl5.unity
+    guid: 64af75311a02b6e459216817c834eaa4
+  - enabled: 1
+    path: Assets/Scenes/intre5.unity
+    guid: a6647af390e1a9a4291b987cf7b8db88
+  - enabled: 1
+    path: Assets/Scenes/byebye.unity
+    guid: cb40e12df55b7064294705c3c5c37529
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
